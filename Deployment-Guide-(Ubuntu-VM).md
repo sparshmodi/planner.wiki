@@ -1,4 +1,4 @@
-# Commands to run on ubuntu VM
+# Commands to run
 ***
 
 #### Use this command to become the root user
