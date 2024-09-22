@@ -1,7 +1,7 @@
-# Commands to install docker and git on ubuntu VM
+# Commands to run on ubuntu VM
 ***
 
-#### Run these commands before installing any of the above
+#### Run these commands before installing any of the below
 ```
 sudo -s
 apt update
@@ -19,4 +19,10 @@ docker --version
 ```
 apt install git -y
 git --version
+```
+
+### Docker Compose
+```
+apt install docker-compose
+docker-compose --version
 ```
